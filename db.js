@@ -18,7 +18,7 @@ async function connectDB() {
     }
 }
 
-async function createRoom ({id, name, capacity}) {
+async function createRoom ({_id, name, capacity}) {
     if (!name || typeof name !== 'string' || name.trim() === ''){
         const err = new Error ('le nom de la salle ne doit pas être vide');
         err.status = 400;
