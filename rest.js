@@ -59,8 +59,4 @@ app.get('/reservations', async (req, res) => {
 require('dotenv').config();
 const port = process.env.PORT_REST || 3000;
 
-app.listen(port, () => {
-  console.log(`Serveur REST lancé sur http://localhost:${port}`);
-});
-
 module.exports = app;
